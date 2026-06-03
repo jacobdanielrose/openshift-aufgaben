@@ -111,7 +111,7 @@ FROM alpine:latest
    curl http://localhost:8080/albums/1
    
    # Get albums with max price
-   curl http://localhost:8080/albums?maxPrice=40
+   curl 'http://localhost:8080/albums?maxPrice=40'
    
    # Create a new album
    curl -X POST http://localhost:8080/albums \
